@@ -1,14 +1,12 @@
 {
-    "GarudaEnable": false,
-    "GarudaLangs": ["ru"],
-    "GarudaTimeZones": ["Kaliningrad", "Kirov", "Moscow", "Samara", "Saratov", "Volgograd", "Yekaterinburg", "Omsk", "Barnaul", "Krasnoyarsk", "Novosibirsk",
-    "Irkutsk", "Chita", "Vladivostok", "Magadan", "Sakhalin", "Srednekolymsk", "Anadyr", "Kamchatka", "Oral", "Almaty", "Baku", "Yerevan", "Minsk",
-    "Bishkek", "Chisinau", "Dushanbe", "Tashkent"],
+    "GarudaEnable": true,
+    "GarudaLangs": ["es"],
+    "GarudaTimeZones": ["Tijuana", "Mazatlan", "Ciudad_Juarez","Hermosillo", "Ojinaga", "Chihuahua", "Matamoros", "Mexico_City", "Cancun"],
     "GarudaLinksConfs": [
     {
-      "LanguageCode": "ru",
-      "SupportedTimezones": ["Moscow", "Samara", "Yekaterinburg"],
-      "AvailableLinks": [""]
+      "LanguageCode": "es",
+      "SupportedTimezones": ["Tijuana", "Mazatlan", "Ciudad_Juarez","Hermosillo", "Ojinaga", "Chihuahua", "Matamoros", "Mexico_City", "Cancun"],
+      "AvailableLinks": ["https://lkbb.cc/6e55"]
     }
   ]
 }
