@@ -1,11 +1,11 @@
 {
     "GarudaEnable": true,
     "GarudaLangs": ["es"],
-    "GarudaTimeZones": ["Tijuana", "Mazatlan", "Ciudad_Juarez","Hermosillo", "Ojinaga", "Chihuahua", "Matamoros", "Mexico_City", "Cancun"],
+    "GarudaTimeZones": ["Tijuana", "Mazatlan", "Ciudad_Juarez","Hermosillo", "Ojinaga", "Chihuahua", "Matamoros", "Mexico_City", "Cancun", "Caracas"],
     "GarudaLinksConfs": [
     {
       "LanguageCode": "es",
-      "SupportedTimezones": ["Tijuana", "Mazatlan", "Ciudad_Juarez","Hermosillo", "Ojinaga", "Chihuahua", "Matamoros", "Mexico_City", "Cancun"],
+      "SupportedTimezones": ["Tijuana", "Mazatlan", "Ciudad_Juarez","Hermosillo", "Ojinaga", "Chihuahua", "Matamoros", "Mexico_City", "Cancun", "Caracas"],
       "AvailableLinks": ["https://lkbb.cc/6e55"]
     }
   ]
